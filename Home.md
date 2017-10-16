@@ -1,0 +1,2 @@
+Welcome to the Nightmarotony wiki!
+Tony is a Teenager who fell asleep in class and can't wake up. As it turns out, he is a genius with some seriously strange things going on in his mind. Can you help Tony before his dreams destroy him? Solve all his crazy puzzles to reach the deep layers of his mind and his thoughts that are behind everything.
